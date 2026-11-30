@@ -7,7 +7,7 @@
 Entry for the make.fun bounty **Donut Duel: The 1 kg High-Protein Recipe**.
 
 `main.ts` holds a yeast-donut formula for 1 kg of strong (12-14% protein) flour,
-checks its baker's percentages (liquid 69%, instant yeast 1.2%, salt 1.8%,
+checks its baker's percentages (liquid 69%, instant yeast 1.5%, salt 1.8%,
 sugar and butter 12% each), checks the text fits the 1000-character gate, and
 writes the recipe to `/output/entry.txt`.
 
